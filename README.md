@@ -158,7 +158,7 @@ testing, documentation, translations and tooling.
 - Good starting points are issues labelled **`good first issue`** and
   **`help wanted`**.
 - Questions and results go in
-  [Discussions](https://github.com/NurMohammadDuari/TypingMaster-Source/discussions).
+  [Discussions](https://github.com/NurMohammadDuari/TypingMaster12-Source-Code-Decoded/discussions).
 
 ## Legal
 
